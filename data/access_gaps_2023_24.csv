@@ -1,0 +1,11 @@
+dimension,group,pct_hs_offering_cs,sort_order
+Locale,Rural,56,1
+Locale,Urban,58,2
+Locale,Suburban,70,3
+School size,Under 500,43,1
+School size,500-1200,76,2
+School size,Over 1200,91,3
+Free/reduced lunch,Under 25%,65,1
+Free/reduced lunch,25-49%,67,2
+Free/reduced lunch,50-75%,60,3
+Free/reduced lunch,Over 75%,50,4

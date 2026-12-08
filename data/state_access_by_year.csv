@@ -1,0 +1,358 @@
+state,state_name,school_year,pct_hs_offering_cs
+AL,Alabama,2019-20,57.0
+AL,Alabama,2020-21,82.0
+AL,Alabama,2021-22,85.0
+AL,Alabama,2022-23,95.0
+AL,Alabama,2023-24,94.0
+AL,Alabama,2024-25,92.0
+AL,Alabama,2025-26,94.0
+AK,Alaska,2019-20,32.0
+AK,Alaska,2020-21,42.0
+AK,Alaska,2021-22,51.0
+AK,Alaska,2022-23,
+AK,Alaska,2023-24,
+AK,Alaska,2024-25,34.0
+AK,Alaska,2025-26,35.0
+AZ,Arizona,2019-20,38.0
+AZ,Arizona,2020-21,36.0
+AZ,Arizona,2021-22,
+AZ,Arizona,2022-23,
+AZ,Arizona,2023-24,43.0
+AZ,Arizona,2024-25,47.0
+AZ,Arizona,2025-26,
+AR,Arkansas,2019-20,89.0
+AR,Arkansas,2020-21,92.0
+AR,Arkansas,2021-22,92.0
+AR,Arkansas,2022-23,99.0
+AR,Arkansas,2023-24,100.0
+AR,Arkansas,2024-25,100.0
+AR,Arkansas,2025-26,100.0
+CA,California,2019-20,
+CA,California,2020-21,
+CA,California,2021-22,
+CA,California,2022-23,45.0
+CA,California,2023-24,52.0
+CA,California,2024-25,58.0
+CA,California,2025-26,65.0
+CO,Colorado,2019-20,
+CO,Colorado,2020-21,57.0
+CO,Colorado,2021-22,54.0
+CO,Colorado,2022-23,59.0
+CO,Colorado,2023-24,66.0
+CO,Colorado,2024-25,69.0
+CO,Colorado,2025-26,
+CT,Connecticut,2019-20,82.0
+CT,Connecticut,2020-21,77.0
+CT,Connecticut,2021-22,84.0
+CT,Connecticut,2022-23,84.0
+CT,Connecticut,2023-24,84.0
+CT,Connecticut,2024-25,87.0
+CT,Connecticut,2025-26,
+DE,Delaware,2019-20,68.0
+DE,Delaware,2020-21,55.0
+DE,Delaware,2021-22,40.0
+DE,Delaware,2022-23,
+DE,Delaware,2023-24,61.0
+DE,Delaware,2024-25,61.0
+DE,Delaware,2025-26,67.0
+DC,District of Columbia,2019-20,41.0
+DC,District of Columbia,2020-21,37.0
+DC,District of Columbia,2021-22,45.0
+DC,District of Columbia,2022-23,
+DC,District of Columbia,2023-24,53.0
+DC,District of Columbia,2024-25,60.0
+DC,District of Columbia,2025-26,60.0
+FL,Florida,2019-20,33.0
+FL,Florida,2020-21,38.0
+FL,Florida,2021-22,40.0
+FL,Florida,2022-23,
+FL,Florida,2023-24,38.0
+FL,Florida,2024-25,
+FL,Florida,2025-26,43.0
+GA,Georgia,2019-20,55.0
+GA,Georgia,2020-21,61.0
+GA,Georgia,2021-22,66.0
+GA,Georgia,2022-23,71.0
+GA,Georgia,2023-24,78.0
+GA,Georgia,2024-25,81.0
+GA,Georgia,2025-26,83.0
+HI,Hawaii,2019-20,62.0
+HI,Hawaii,2020-21,72.0
+HI,Hawaii,2021-22,77.0
+HI,Hawaii,2022-23,72.0
+HI,Hawaii,2023-24,72.0
+HI,Hawaii,2024-25,67.0
+HI,Hawaii,2025-26,74.0
+ID,Idaho,2019-20,38.0
+ID,Idaho,2020-21,40.0
+ID,Idaho,2021-22,38.0
+ID,Idaho,2022-23,38.0
+ID,Idaho,2023-24,46.0
+ID,Idaho,2024-25,44.0
+ID,Idaho,2025-26,52.0
+IL,Illinois,2019-20,43.0
+IL,Illinois,2020-21,44.0
+IL,Illinois,2021-22,54.0
+IL,Illinois,2022-23,60.0
+IL,Illinois,2023-24,58.0
+IL,Illinois,2024-25,71.0
+IL,Illinois,2025-26,
+IN,Indiana,2019-20,72.0
+IN,Indiana,2020-21,74.0
+IN,Indiana,2021-22,85.0
+IN,Indiana,2022-23,91.0
+IN,Indiana,2023-24,89.0
+IN,Indiana,2024-25,93.0
+IN,Indiana,2025-26,
+IA,Iowa,2019-20,66.0
+IA,Iowa,2020-21,64.0
+IA,Iowa,2021-22,71.0
+IA,Iowa,2022-23,84.0
+IA,Iowa,2023-24,84.0
+IA,Iowa,2024-25,86.0
+IA,Iowa,2025-26,93.0
+KS,Kansas,2019-20,27.0
+KS,Kansas,2020-21,40.0
+KS,Kansas,2021-22,36.0
+KS,Kansas,2022-23,35.0
+KS,Kansas,2023-24,38.0
+KS,Kansas,2024-25,47.0
+KS,Kansas,2025-26,
+KY,Kentucky,2019-20,45.0
+KY,Kentucky,2020-21,51.0
+KY,Kentucky,2021-22,63.0
+KY,Kentucky,2022-23,79.0
+KY,Kentucky,2023-24,76.0
+KY,Kentucky,2024-25,75.0
+KY,Kentucky,2025-26,75.0
+LA,Louisiana,2019-20,23.0
+LA,Louisiana,2020-21,29.0
+LA,Louisiana,2021-22,32.0
+LA,Louisiana,2022-23,35.0
+LA,Louisiana,2023-24,39.0
+LA,Louisiana,2024-25,39.0
+LA,Louisiana,2025-26,55.0
+ME,Maine,2019-20,56.0
+ME,Maine,2020-21,60.0
+ME,Maine,2021-22,66.0
+ME,Maine,2022-23,
+ME,Maine,2023-24,62.0
+ME,Maine,2024-25,59.0
+ME,Maine,2025-26,62.0
+MD,Maryland,2019-20,90.0
+MD,Maryland,2020-21,92.0
+MD,Maryland,2021-22,98.0
+MD,Maryland,2022-23,99.0
+MD,Maryland,2023-24,100.0
+MD,Maryland,2024-25,100.0
+MD,Maryland,2025-26,
+MA,Massachusetts,2019-20,82.0
+MA,Massachusetts,2020-21,78.0
+MA,Massachusetts,2021-22,83.0
+MA,Massachusetts,2022-23,
+MA,Massachusetts,2023-24,81.0
+MA,Massachusetts,2024-25,83.0
+MA,Massachusetts,2025-26,
+MI,Michigan,2019-20,37.0
+MI,Michigan,2020-21,44.0
+MI,Michigan,2021-22,46.0
+MI,Michigan,2022-23,55.0
+MI,Michigan,2023-24,54.0
+MI,Michigan,2024-25,
+MI,Michigan,2025-26,62.0
+MN,Minnesota,2019-20,24.0
+MN,Minnesota,2020-21,21.0
+MN,Minnesota,2021-22,28.0
+MN,Minnesota,2022-23,36.0
+MN,Minnesota,2023-24,34.0
+MN,Minnesota,2024-25,36.0
+MN,Minnesota,2025-26,
+MS,Mississippi,2019-20,48.0
+MS,Mississippi,2020-21,65.0
+MS,Mississippi,2021-22,60.0
+MS,Mississippi,2022-23,78.0
+MS,Mississippi,2023-24,85.0
+MS,Mississippi,2024-25,87.0
+MS,Mississippi,2025-26,90.0
+MO,Missouri,2019-20,50.0
+MO,Missouri,2020-21,49.0
+MO,Missouri,2021-22,50.0
+MO,Missouri,2022-23,58.0
+MO,Missouri,2023-24,56.0
+MO,Missouri,2024-25,62.0
+MO,Missouri,2025-26,
+MT,Montana,2019-20,36.0
+MT,Montana,2020-21,37.0
+MT,Montana,2021-22,36.0
+MT,Montana,2022-23,34.0
+MT,Montana,2023-24,31.0
+MT,Montana,2024-25,38.0
+MT,Montana,2025-26,23.0
+NE,Nebraska,2019-20,46.0
+NE,Nebraska,2020-21,52.0
+NE,Nebraska,2021-22,50.0
+NE,Nebraska,2022-23,52.0
+NE,Nebraska,2023-24,51.0
+NE,Nebraska,2024-25,70.0
+NE,Nebraska,2025-26,
+NV,Nevada,2019-20,77.0
+NV,Nevada,2020-21,83.0
+NV,Nevada,2021-22,83.0
+NV,Nevada,2022-23,96.0
+NV,Nevada,2023-24,98.0
+NV,Nevada,2024-25,99.0
+NV,Nevada,2025-26,
+NH,New Hampshire,2019-20,67.0
+NH,New Hampshire,2020-21,78.0
+NH,New Hampshire,2021-22,82.0
+NH,New Hampshire,2022-23,81.0
+NH,New Hampshire,2023-24,95.0
+NH,New Hampshire,2024-25,94.0
+NH,New Hampshire,2025-26,90.0
+NJ,New Jersey,2019-20,68.0
+NJ,New Jersey,2020-21,67.0
+NJ,New Jersey,2021-22,82.0
+NJ,New Jersey,2022-23,86.0
+NJ,New Jersey,2023-24,86.0
+NJ,New Jersey,2024-25,88.0
+NJ,New Jersey,2025-26,
+NM,New Mexico,2019-20,32.0
+NM,New Mexico,2020-21,44.0
+NM,New Mexico,2021-22,41.0
+NM,New Mexico,2022-23,50.0
+NM,New Mexico,2023-24,54.0
+NM,New Mexico,2024-25,48.0
+NM,New Mexico,2025-26,
+NY,New York,2019-20,50.0
+NY,New York,2020-21,48.0
+NY,New York,2021-22,49.0
+NY,New York,2022-23,52.0
+NY,New York,2023-24,50.0
+NY,New York,2024-25,51.0
+NY,New York,2025-26,
+NC,North Carolina,2019-20,51.0
+NC,North Carolina,2020-21,59.0
+NC,North Carolina,2021-22,61.0
+NC,North Carolina,2022-23,71.0
+NC,North Carolina,2023-24,69.0
+NC,North Carolina,2024-25,70.0
+NC,North Carolina,2025-26,88.0
+ND,North Dakota,2019-20,
+ND,North Dakota,2020-21,
+ND,North Dakota,2021-22,
+ND,North Dakota,2022-23,75.0
+ND,North Dakota,2023-24,84.0
+ND,North Dakota,2024-25,83.0
+ND,North Dakota,2025-26,
+OH,Ohio,2019-20,50.0
+OH,Ohio,2020-21,48.0
+OH,Ohio,2021-22,62.0
+OH,Ohio,2022-23,61.0
+OH,Ohio,2023-24,61.0
+OH,Ohio,2024-25,74.0
+OH,Ohio,2025-26,
+OK,Oklahoma,2019-20,37.0
+OK,Oklahoma,2020-21,53.0
+OK,Oklahoma,2021-22,64.0
+OK,Oklahoma,2022-23,
+OK,Oklahoma,2023-24,72.0
+OK,Oklahoma,2024-25,72.0
+OK,Oklahoma,2025-26,
+OR,Oregon,2019-20,
+OR,Oregon,2020-21,63.0
+OR,Oregon,2021-22,64.0
+OR,Oregon,2022-23,60.0
+OR,Oregon,2023-24,56.0
+OR,Oregon,2024-25,58.0
+OR,Oregon,2025-26,
+PA,Pennsylvania,2019-20,63.0
+PA,Pennsylvania,2020-21,67.0
+PA,Pennsylvania,2021-22,71.0
+PA,Pennsylvania,2022-23,75.0
+PA,Pennsylvania,2023-24,78.0
+PA,Pennsylvania,2024-25,86.0
+PA,Pennsylvania,2025-26,
+RI,Rhode Island,2019-20,86.0
+RI,Rhode Island,2020-21,86.0
+RI,Rhode Island,2021-22,80.0
+RI,Rhode Island,2022-23,83.0
+RI,Rhode Island,2023-24,79.0
+RI,Rhode Island,2024-25,79.0
+RI,Rhode Island,2025-26,
+SC,South Carolina,2019-20,80.0
+SC,South Carolina,2020-21,90.0
+SC,South Carolina,2021-22,93.0
+SC,South Carolina,2022-23,94.0
+SC,South Carolina,2023-24,92.0
+SC,South Carolina,2024-25,92.0
+SC,South Carolina,2025-26,100.0
+SD,South Dakota,2019-20,38.0
+SD,South Dakota,2020-21,39.0
+SD,South Dakota,2021-22,42.0
+SD,South Dakota,2022-23,51.0
+SD,South Dakota,2023-24,55.0
+SD,South Dakota,2024-25,48.0
+SD,South Dakota,2025-26,
+TN,Tennessee,2019-20,50.0
+TN,Tennessee,2020-21,54.0
+TN,Tennessee,2021-22,60.0
+TN,Tennessee,2022-23,64.0
+TN,Tennessee,2023-24,61.0
+TN,Tennessee,2024-25,83.0
+TN,Tennessee,2025-26,90.0
+TX,Texas,2019-20,49.0
+TX,Texas,2020-21,47.0
+TX,Texas,2021-22,54.0
+TX,Texas,2022-23,56.0
+TX,Texas,2023-24,48.0
+TX,Texas,2024-25,48.0
+TX,Texas,2025-26,
+UT,Utah,2019-20,70.0
+UT,Utah,2020-21,74.0
+UT,Utah,2021-22,73.0
+UT,Utah,2022-23,77.0
+UT,Utah,2023-24,81.0
+UT,Utah,2024-25,82.0
+UT,Utah,2025-26,81.0
+VT,Vermont,2019-20,60.0
+VT,Vermont,2020-21,64.0
+VT,Vermont,2021-22,76.0
+VT,Vermont,2022-23,73.0
+VT,Vermont,2023-24,60.0
+VT,Vermont,2024-25,64.0
+VT,Vermont,2025-26,
+VA,Virginia,2019-20,73.0
+VA,Virginia,2020-21,
+VA,Virginia,2021-22,75.0
+VA,Virginia,2022-23,74.0
+VA,Virginia,2023-24,68.0
+VA,Virginia,2024-25,69.0
+VA,Virginia,2025-26,
+WA,Washington,2019-20,40.0
+WA,Washington,2020-21,41.0
+WA,Washington,2021-22,44.0
+WA,Washington,2022-23,48.0
+WA,Washington,2023-24,50.0
+WA,Washington,2024-25,51.0
+WA,Washington,2025-26,52.0
+WV,West Virginia,2019-20,75.0
+WV,West Virginia,2020-21,76.0
+WV,West Virginia,2021-22,78.0
+WV,West Virginia,2022-23,78.0
+WV,West Virginia,2023-24,78.0
+WV,West Virginia,2024-25,82.0
+WV,West Virginia,2025-26,
+WI,Wisconsin,2019-20,49.0
+WI,Wisconsin,2020-21,51.0
+WI,Wisconsin,2021-22,56.0
+WI,Wisconsin,2022-23,52.0
+WI,Wisconsin,2023-24,54.0
+WI,Wisconsin,2024-25,59.0
+WI,Wisconsin,2025-26,
+WY,Wyoming,2019-20,41.0
+WY,Wyoming,2020-21,50.0
+WY,Wyoming,2021-22,55.0
+WY,Wyoming,2022-23,63.0
+WY,Wyoming,2023-24,74.0
+WY,Wyoming,2024-25,64.0
+WY,Wyoming,2025-26,69.0
